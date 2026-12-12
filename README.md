@@ -1,12 +1,18 @@
 # Julie Collazos
 
-Développeuse iOS et formatrice. Je fais des apps iPhone en SwiftUI, de l'interface jusqu'aux tests.
+Développeuse iOS et formatrice. Je conçois, développe et publie des apps iPhone en SwiftUI.
 
-J'ai conçu et animé le cursus iOS du titre **Concepteur Développeur d'Applications, spécialité iOS**. J'ai écrit le code des supports de formation. Les dépôts publics ci-dessous viennent de ce cursus.
+### Apps publiées sur l'App Store
 
-### App publiée
+- **[MyFoodieScan : Recettes & Menus](https://apps.apple.com/fr/app/myfoodiescan-recettes-menus/id6756264171)** : scan de recettes imprimées ou manuscrites, planning des menus de la semaine, liste de courses envoyée vers Apple Rappels, mode cuisine piloté à la voix.
+- **[Families in Paris](https://apps.apple.com/fr/app/families-in-paris/id6824208932)** : sorties, ateliers et parcs en famille à Paris et en Île-de-France, avec des filtres par âge, par prix et par distance.
+- **[MyOwnDiary : Journal Quotidien](https://apps.apple.com/fr/app/myowndiary-journal-quotidien/id6838307957)** : journal intime avec photos, suivi d'humeur, carte des souvenirs, verrouillage par Face ID, en 17 langues.
 
-[ToDo Spark](https://apps.apple.com/app/id6445956103) : app iOS disponible sur l'App Store.
+Les trois apps ne collectent aucune donnée et n'affichent pas de publicité.
+
+### Formation
+
+J'ai conçu et animé le cursus iOS du titre **Concepteur Développeur d'Applications, spécialité iOS**. J'ai écrit le code des supports de formation listés ci-dessous.
 
 ### Supports de formation iOS
 
@@ -16,7 +22,7 @@ J'ai conçu et animé le cursus iOS du titre **Concepteur Développeur d'Applica
 
 ### Stack
 
-Swift, SwiftUI, UIKit, MVVM, `async/await`, URLSession, XCTest, XCUITest, Git.
+Swift, SwiftUI, UIKit, MVVM, `async/await`, URLSession, XCTest, XCUITest, OCR, widgets, iCloud, achats intégrés, Git.
 
 ### Contact
 
