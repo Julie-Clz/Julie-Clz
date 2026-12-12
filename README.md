@@ -1,6 +1,6 @@
 # Julie Collazos
 
-Développeuse iOS et formatrice. Je conçois, développe et publie des apps iPhone en SwiftUI.
+Développeuse iOS. Je conçois, développe et publie des apps iPhone en SwiftUI.
 
 ### Apps publiées sur l'App Store
 
