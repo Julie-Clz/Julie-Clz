@@ -8,8 +8,9 @@ Développeuse iOS. Je fais des apps iPhone en SwiftUI, de l'interface jusqu'aux 
 
 ### Projets publics
 
-- **[NetworkingAsyncAwaitPackage](https://github.com/Julie-Clz/NetworkingAsyncAwaitPackage)** : package Swift pour les appels HTTP en `async/await`, avec décodage JSON et erreurs typées.
+- **[EncyclopedieApp-WikipediaAPI](https://github.com/Julie-Clz/EncyclopedieApp-WikipediaAPI)** : app SwiftUI en MVVM qui appelle l'API de Wikipédia pour chercher des articles. SwiftUI, `async/await`, `JSONDecoder`.
 - **[MoviesWithUITestingTemplate](https://github.com/Julie-Clz/MoviesWithUITestingTemplate)** : app SwiftUI en MVVM, avec tests unitaires et tests d'interface.
+- **[NetworkingAsyncAwaitPackage](https://github.com/Julie-Clz/NetworkingAsyncAwaitPackage)** : package Swift pour les appels HTTP en `async/await`, avec décodage JSON et erreurs typées.
 
 ### Stack
 
