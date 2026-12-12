@@ -1,16 +1,20 @@
-## Hi there 👋
+# Julie Collazos
 
-<!--
-**Julie-Clz/Julie-Clz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeuse iOS. Je fais des apps iPhone en SwiftUI, de l'interface jusqu'aux tests.
 
-Here are some ideas to get you started:
+### App publiée
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[ToDo Spark](https://apps.apple.com/app/id6445956103) : app iOS disponible sur l'App Store.
+
+### Projets publics
+
+- **[NetworkingAsyncAwaitPackage](https://github.com/Julie-Clz/NetworkingAsyncAwaitPackage)** : package Swift pour les appels HTTP en `async/await`, avec décodage JSON et erreurs typées.
+- **[MoviesWithUITestingTemplate](https://github.com/Julie-Clz/MoviesWithUITestingTemplate)** : app SwiftUI en MVVM, avec tests unitaires et tests d'interface.
+
+### Stack
+
+Swift, SwiftUI, UIKit, MVVM, `async/await`, URLSession, XCTest, XCUITest, Git.
+
+### Contact
+
+Email : [julie.dev@proton.me](mailto:julie.dev@proton.me)
